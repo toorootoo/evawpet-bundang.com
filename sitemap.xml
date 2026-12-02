@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://evawpet-bundang.com/</loc>
-    <lastmod>2026-07-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://evawpet-bundang.com/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://evawpet-bundang.com/pangyo/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://evawpet-bundang.com/yongin/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://evawpet-bundang.com/suji/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://evawpet-bundang.com/jukjeon/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://evawpet-bundang.com/giheung/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://evawpet-bundang.com/cheoin/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://evawpet-bundang.com/gwangju/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://evawpet-bundang.com/jeongja-seohyeon/</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>
